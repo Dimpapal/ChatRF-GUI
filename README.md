@@ -4,6 +4,8 @@
 
 # ChatRF: AI-Enhanced Ham Radio Repeater
 
+##This version of ChatRF supports GUI. Please first go through the original installation of the scripts, without using GUI script. After installation is complete and ChatRF console mode functions properly, you may use chatrf_gui.py to launch the application through GUI.
+
 **ChatRF** is a modular Python-based ham radio repeater system enhanced with an embedded conversational AI assistant.
 Designed for amateur radio enthusiasts, this project integrates real-time AI interaction, audio signal processing, DTMF command handling, weather updates, satellite tracking, callsign lookups, and more, all through standard RF equipment and a local computer (e.g., Raspberry Pi).
 
